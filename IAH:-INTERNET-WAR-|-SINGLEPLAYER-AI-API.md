@@ -5,6 +5,7 @@ Default API Endpoint: http://127.0.0.1:6800/[request_name]
 ## Requests
 ### /v1/playerstate
 **GET** Returns back string that represents Game Player State.
+**POST** Transition the Game Player to a certain State. {transition,transitionValue}
 ### /v1/tpscreen
 ### /v1/tiles
 ### /v1/grid

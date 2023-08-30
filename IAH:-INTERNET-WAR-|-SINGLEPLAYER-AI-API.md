@@ -2,6 +2,8 @@
 
 Default API Endpoint: http://127.0.0.1:6800/[request_name]
 
+Use GET Requests to get something and POST to alter something.
+
 ## Requests
 ### /v1/playerstate
 **GET** Returns back string that represents Game Player State.

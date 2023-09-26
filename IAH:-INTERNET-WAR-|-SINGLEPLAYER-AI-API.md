@@ -114,6 +114,11 @@ Note: The IP is not a real IP, and it is a fictional IP.
 ### /v1/botaction
 ### /v1/tileaction
 ### /v1/frameworkaction
+
+**POST** Use Framework (Heal/Upgrade/Equip) on ANY Bot. This takes uniqueID, and entityUniqueID. uniqueID is the ID of the tile that you can get using /v1/tiles endpoint. 
+
+https://i.gyazo.com/3b67ad02e8e639ad2a974cc1562f270c.jpg
+
 ### /v1/buffer
 
 **GET** Get Website Data from the Website Buffer. As you browse the Internet, your buffer becomes filled with websites.

@@ -96,3 +96,5 @@ https://i.gyazo.com/07a5194cd6fcdb7a0008e3a5f52318dc.png
 ### /v1/frameworkaction
 ### /v1/buffer
 ### /v1/levelup
+
+**GET/POST** Initiate Level Up Sequence so that you can select Chaos or TP Cards.

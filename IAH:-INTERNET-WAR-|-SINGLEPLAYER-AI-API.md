@@ -22,7 +22,7 @@ Use GET Requests to get something and POST to alter something.
 
 **POST** Transition the Game Player to a certain State. {transition,transitionValue}
 
-Transitions are needed when you want to navigate the main menus. For example,   {"transition", "MAIN_MENU"} or to select ScriptKiddie {"transition", "HACKER_SELECT", "transitionValue", 0}
+Transitions are needed when you want to navigate the main menus. For example,   {"transition": "MAIN_MENU"} or to select ScriptKiddie {"transition": "HACKER_SELECT", "transitionValue" : 0}
 
 Potential Hackers:
 
@@ -62,7 +62,20 @@ Cookie = 31,
 ***
 
 ### /v1/tpscreen
+
+**GET** Return a container object with an array of objects representing Chaos or TP Card that you can select.
+
+**POST** Choose a Chaos Card or TP Card. ->    {"action", 0} -> Select First Card.
+
+https://i.gyazo.com/8e375b3f859fd92626b783c364f39b7b.png
+
 ### /v1/tiles
+
+**GET** Return currently presents tiles in the game and data associated with them.
+
+https://i.gyazo.com/07a5194cd6fcdb7a0008e3a5f52318dc.png
+
+
 ### /v1/grid
 ### /v1/entities
 

@@ -104,6 +104,13 @@ https://github.com/VitaliKirpu/IAH_SinglePlayerAITemplate/blob/master/IAH_Single
 **GET** Returns fps, timeRunning (in seconds), and version string of the game. Potentially, some competitive matches will run on specific game versions and won't include the latest updates not to break any meta builds that are currently in use in the leagues.
 
 ### /v1/apipassword
+
+**POST** Send ( apiKey and ip), the API Key is your API key that you get when you purchase API, and the IP is 127.0.0.1 for the campaign mode. IP is an identifier that identifies a Remote User Bot, you can think of it as a Username or a secondary Nickname.
+
+https://i.gyazo.com/41349207ae2c7465665c386660d3ff2f.mp4
+
+Note: The IP is not a real IP, and it is a fictional IP.
+
 ### /v1/botaction
 ### /v1/tileaction
 ### /v1/frameworkaction

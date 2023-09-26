@@ -99,8 +99,10 @@ https://github.com/VitaliKirpu/IAH_SinglePlayerAITemplate/blob/master/IAH_Single
 
 **GET** Returns current time scale (Unity Time.time); this is tactical mode speed. Especially in competitive mode, this sometimes can get as low as 0.1.
 
-
 ### /v1/system
+
+**GET** Returns fps, timeRunning (in seconds), and version string of the game. Potentially, some competitive matches will run on specific game versions and won't include the latest updates not to break any meta builds that are currently in use in the leagues.
+
 ### /v1/apipassword
 ### /v1/botaction
 ### /v1/tileaction

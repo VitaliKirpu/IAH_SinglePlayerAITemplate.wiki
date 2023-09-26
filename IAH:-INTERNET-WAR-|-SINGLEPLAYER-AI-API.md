@@ -113,6 +113,13 @@ Note: The IP is not a real IP, and it is a fictional IP.
 
 ### /v1/botaction
 ### /v1/tileaction
+
+**POST** Takes uniqueID which is Tile uniqueID, and action.
+
+action: -1: just open or close, 0-4 Button Index -> which button to press, you can send button index without opening Tile too, game will open Tile for you and click button.
+
+https://i.gyazo.com/3c97a56f794866c8a62eb771a5b0583c.png
+
 ### /v1/frameworkaction
 
 **POST** Use Framework (Heal/Upgrade/Equip) on ANY Bot. This takes uniqueID, and entityUniqueID. uniqueID is the ID of the tile that you can get using /v1/tiles endpoint. 

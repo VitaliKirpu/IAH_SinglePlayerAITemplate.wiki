@@ -84,6 +84,9 @@ https://i.gyazo.com/07a5194cd6fcdb7a0008e3a5f52318dc.png
 
 
 ### /v1/raycast
+
+**GET** Takes uniqueID and targetUniqueID, which are entityID's, and tries to create a ray cast from uniqueID to targetUniqueID. This is useful if you want to check if there is an obstacle before attempting to shoot.
+
 ### /v1/cpubusy
 ### /v1/time
 ### /v1/system

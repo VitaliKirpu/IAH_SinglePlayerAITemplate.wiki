@@ -77,6 +77,9 @@ https://i.gyazo.com/07a5194cd6fcdb7a0008e3a5f52318dc.png
 
 
 ### /v1/grid
+
+**GET** Return A* Node list if you want to do your own pathfinding algorithm.
+
 ### /v1/entities
 
 

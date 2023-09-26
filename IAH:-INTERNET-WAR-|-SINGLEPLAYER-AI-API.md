@@ -95,6 +95,13 @@ https://i.gyazo.com/07a5194cd6fcdb7a0008e3a5f52318dc.png
 ### /v1/tileaction
 ### /v1/frameworkaction
 ### /v1/buffer
+
+**GET** Get Website Data from the Website Buffer. As you browse the Internet, your buffer becomes filled with websites.
+
+https://i.gyazo.com/7c37847358cf7a8988cbfa0efb9c505c.png
+
+**POST** Takes bufferUniqueID, and tileUniqueID, this places website from the buffer to the map tile. It's like drag and drop.
+
 ### /v1/levelup
 
 **GET/POST** Initiate Level Up Sequence so that you can select Chaos or TP Cards.

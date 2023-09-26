@@ -96,6 +96,10 @@ https://github.com/VitaliKirpu/IAH_SinglePlayerAITemplate/blob/master/IAH_Single
 **GET** Returns true or false; when we perform actions, the computer CPU will become busy, and usually, actions you perform trigger a hostile response.
 
 ### /v1/time
+
+**GET** Returns current time scale (Unity Time.time); this is tactical mode speed. Especially in competitive mode, this sometimes can get as low as 0.1.
+
+
 ### /v1/system
 ### /v1/apipassword
 ### /v1/botaction

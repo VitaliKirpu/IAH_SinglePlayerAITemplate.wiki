@@ -82,6 +82,10 @@ https://i.gyazo.com/07a5194cd6fcdb7a0008e3a5f52318dc.png
 
 ### /v1/entities
 
+**GET** Return a List of all entities that are currently present in the game.
+
+You can learn more about values it returns here and purpose of this endpoint:
+https://github.com/VitaliKirpu/IAH_SinglePlayerAITemplate/blob/master/IAH_SinglePlayerAutomation/Class/Entity.cs
 
 ### /v1/raycast
 

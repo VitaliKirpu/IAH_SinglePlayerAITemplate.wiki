@@ -92,6 +92,9 @@ https://github.com/VitaliKirpu/IAH_SinglePlayerAITemplate/blob/master/IAH_Single
 **GET** Takes uniqueID and targetUniqueID, which are entityID's, and tries to create a ray cast from uniqueID to targetUniqueID. This is useful if you want to check if there is an obstacle before attempting to shoot.
 
 ### /v1/cpubusy
+
+**GET** Returns true or false; when we perform actions, the computer CPU will become busy, and usually, actions you perform trigger a hostile response.
+
 ### /v1/time
 ### /v1/system
 ### /v1/apipassword

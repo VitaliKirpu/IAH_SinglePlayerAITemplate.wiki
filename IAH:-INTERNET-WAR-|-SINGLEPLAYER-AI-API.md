@@ -24,10 +24,49 @@ Use GET Requests to get something and POST to alter something.
 
 Transitions are needed when you want to navigate the main menus. For example,   {"transition", "MAIN_MENU"} or to select ScriptKiddie {"transition", "HACKER_SELECT", "transitionValue", 0}
 
+Potential Hackers:
+
+ScriptKiddie = 0,
+Java = 1,
+Ping = 2,
+Overflow = 3,
+Backstab = 4,
+Dns = 5,
+Deepthroat = 6,
+Sonic = 7,
+Scanner = 8,
+Contract = 9,
+DevOps = 10,
+Jack = 11,
+Whale = 12,
+Null = 13,
+Terror = 14,
+Troll = 15,
+Filter = 16,
+Pro = 17,
+Freelancer = 18,
+Node = 19,
+Toxic = 20,
+Prince = 21,
+Drama = 22,
+Liar = 23,
+Crab = 24,
+Block = 25,
+Pixel = 26,
+Senior = 27,
+WhiteHat = 28,
+BlackHat = 29,
+Spy = 30,
+Cookie = 31,
+
+***
+
 ### /v1/tpscreen
 ### /v1/tiles
 ### /v1/grid
 ### /v1/entities
+
+
 ### /v1/raycast
 ### /v1/cpubusy
 ### /v1/time
